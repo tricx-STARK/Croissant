@@ -22,7 +22,7 @@ export const siteConfig = {
   ],
   downloads: [
     { name: 'Intel Mac', detail: 'macOS · x86_64', url: null as string | null },
-    { name: 'Apple Silicon', detail: 'macOS · ARM64 build', url: null as string | null },
+    { name: 'Apple Silicon', detail: 'macOS · ARM64 preview', url: 'https://github.com/tricx-STARK/Croissant/releases/download/desktop-preview-1/Croissant-Apple-Silicon.dmg' as string | null },
     { name: 'Windows x64', detail: 'Windows · x64 preview', url: 'https://github.com/tricx-STARK/Croissant/releases/download/windows-x64-preview/Croissant-Windows-x64.exe' as string | null },
     { name: 'Windows ARM64', detail: 'Windows · ARM64 preview', url: null as string | null },
   ],
