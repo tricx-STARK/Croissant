@@ -132,6 +132,23 @@ The extensive 84-feature toolkit refers to the macOS foundation. Windows current
 
 Hardware support, operating system permissions, and available integrations can affect individual features.
 
+## Update 2.20 
+
+Storage Cleanup:  Reclaim space safely without guesswork. Scan and review caches, logs, temp files, app leftovers, crash reports, and Windows Update remnants—complete with exact file sizes and paths—before anything is moved to the Trash or Recycle Bin.
+
+Typing Sounds:  Add tactile, system-wide keystroke audio with Soft, Mechanical, and Crisp profiles, adjustable volume, and subtle natural variation. Built with privacy first: only key-press events are detected, never the text you type.
+
+Media Optimizer: Automatically optimise copied images and media right from your clipboard with customisable size, quality, and format settings.
+
+macOS: Images and videos
+Windows: Images, videos, and PDFs (powered locally via ffmpeg/Ghostscript)
+Menu Bar Divider: macOS only Keep your menu bar clutter-free with a movable divider and persistent chevron toggle. Command-drag to position it anywhere, and click the chevron to instantly hide or reveal icons to its left.
+
+Face Unlock: Fast, secure, and fully local authentication tailored to your OS:
+
+macOS: On-device Core ML face recognition using a bundled ArcFace model, with face templates and login credentials stored securely in your login Keychain.
+Windows: Built-in Windows Hello verification with an optional app-open/restore guard, plus quick verify and lock actions.
+
 ## Credit and Attribution
 
 **Croissant is based on and inspired by Vorssaint.**
