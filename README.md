@@ -157,6 +157,11 @@ Full credit belongs to Vorssaint and its contributors for the original applicati
 
 Croissant’s branding and Windows adaptation build on that existing foundation. Original copyright notices and upstream attribution remain part of the project.
 
+### New Features in 2.20
+Storage Cleanup — inspired by Purge
+Typing Sounds — inspired by Thock
+Face Unlock — inspired by Glance
+Media Optimizer — inspired by Clop
 ## Experience Croissant
 
 Whether you are adjusting audio, organizing windows, reviewing a download, or reaching for a quick note, Croissant brings useful controls closer to your workflow.
